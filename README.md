@@ -101,7 +101,7 @@ mvn clean install
 cp .env.example .env
 ```
 ```env
-JWT_SECRET=raceflow-dev-secret-key-for-local-dev-only-32chars
+JWT_SECRET=<genera-uno-con: openssl rand -base64 48>
 AUTH_SERVICE_URL=http://localhost:8081
 ROOM_SERVICE_URL=http://localhost:8082
 REALTIME_SERVICE_URL=http://localhost:8083
